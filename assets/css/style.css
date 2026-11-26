@@ -228,3 +228,11 @@ p  { margin: 0 0 1em; }
 .footer-grid h3 { font-family: var(--font-sans); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: #8aa0a9; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); margin-top: 2.5rem; padding-top: 1.25rem; font-size: .85rem; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* Lecture des interventions et du cadrage */
+.section-link { margin-top: 1.5rem; }
+details { border-bottom: 1px solid var(--line); padding-block: 1.2rem; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin-top: 1rem; }
+section[id] { scroll-margin-top: 90px; }
+
